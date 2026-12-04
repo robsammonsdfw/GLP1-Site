@@ -1,0 +1,340 @@
+{
+  "version": "5.0-www.1",
+  "_readme": [
+    "ONE menu for www.embracehealth.ai and shop.embracehealth.ai. Built from the v5.0 handoff (data/navigation.json).",
+    "href = where the link goes. href null = no verified destination yet: it shows in the menu as plain text, not a link.",
+    "To switch a link on, put its destination in href. A path starting with / is a page on www; a full https:// URL is anything else (Shopify, the app).",
+    "Sermorelin was missing from v5 and is added under Peptides on purpose."
+  ],
+  "utility": [
+    {
+      "label": "How It Works",
+      "href": null,
+      "links": [
+        { "label": "Telemedicine", "href": null },
+        { "label": "Lab Testing", "href": null },
+        { "label": "At-Home Testing", "href": null },
+        { "label": "Prescription Fulfillment", "href": null }
+      ]
+    },
+    {
+      "label": "Membership & Rewards",
+      "href": "/membership",
+      "links": [
+        { "label": "Membership Benefits", "href": "/membership" },
+        { "label": "Plans & Pricing", "href": null },
+        { "label": "Embrace Rewards", "href": "/app/rewards" },
+        { "label": "Refer a Friend", "href": null }
+      ]
+    },
+    {
+      "label": "For Businesses",
+      "href": null,
+      "links": [
+        { "label": "Employers & Brokers", "href": null },
+        { "label": "Coaches & Trainers", "href": null },
+        { "label": "Healthcare Providers", "href": null },
+        { "label": "Neighborhood Merchants", "href": null }
+      ]
+    },
+    {
+      "label": "Help Center",
+      "href": null,
+      "links": [
+        { "label": "FAQs", "href": null },
+        { "label": "Contact Us", "href": null },
+        { "label": "Shipping", "href": null },
+        { "label": "Returns", "href": null },
+        { "label": "Technical Support", "href": null }
+      ]
+    }
+  ],
+  "primary": [
+    {
+      "label": "Men",
+      "view_all": { "label": "View All Men’s Treatments", "href": "/mens-health" },
+      "shop_label": "Shop Now",
+      "learn_more": {
+        "label": "Learn More",
+        "links": [
+          { "label": "Weight Loss", "href": "/weight-loss" },
+          { "label": "GLP-1 Science", "href": "/article/science-of-glp1" },
+          { "label": "Metabolic Reset", "href": "https://glp1.embracehealth.ai" },
+          { "label": "Men’s Health", "href": "/mens-health" },
+          { "label": "Low Testosterone & TRT", "href": "/low-testosterone" },
+          { "label": "Erectile Dysfunction", "href": "/erectile-dysfunction" },
+          { "label": "Sildenafil", "href": "/erectile-dysfunction/sildenafil" },
+          { "label": "Tadalafil", "href": "/erectile-dysfunction/tadalafil" },
+          { "label": "Tri-Mix", "href": "/erectile-dysfunction/tri-mix" },
+          { "label": "Premature Ejaculation", "href": "/premature-ejaculation" },
+          { "label": "Sertraline", "href": "/premature-ejaculation/sertraline" },
+          { "label": "Sermorelin", "href": "/sermorelin" },
+          { "label": "Hair Loss", "href": "/hair-loss" },
+          { "label": "Sleep Testing", "href": "/app/sleep-health" },
+          { "label": "Mental Health", "href": "/app/mental-health" }
+        ]
+      },
+      "groups": [
+        {
+          "label": "Sexual Health",
+          "links": [
+            { "label": "Erectile Dysfunction (ED)", "href": "https://shop.embracehealth.ai/collections/erectile-dysfunction" },
+            { "label": "Premature Ejaculation (PE)", "href": "https://shop.embracehealth.ai/collections/premature-ejaculation" },
+            { "label": "Low Libido & Arousal", "href": "https://shop.embracehealth.ai/collections/sexual-wellness-man" }
+          ]
+        },
+        {
+          "label": "Hormone Health",
+          "links": [
+            { "label": "Low Testosterone & TRT", "href": "https://shop.embracehealth.ai/collections/low-testosterone" },
+            { "label": "Men’s Hormone Lab Panels", "href": "https://shop.embracehealth.ai/collections/mens-labs" }
+          ]
+        },
+        {
+          "label": "Other Treatments",
+          "links": [
+            { "label": "Weight Loss", "href": "https://shop.embracehealth.ai/collections/weight-management-1" },
+            { "label": "Muscle Growth", "href": "https://shop.embracehealth.ai/collections/muscle-growth" },
+            { "label": "Hair Loss", "href": "https://shop.embracehealth.ai/collections/hair-loss" },
+            { "label": "Herpes Treatment", "href": "https://shop.embracehealth.ai/collections/herpes-treatment" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Women",
+      "view_all": { "label": "View All Women’s Treatments", "href": "/womens-health" },
+      "shop_label": "Shop Now",
+      "learn_more": {
+        "label": "Learn More",
+        "links": [
+          { "label": "Weight Loss", "href": "/weight-loss" },
+          { "label": "GLP-1 Science", "href": "/article/science-of-glp1" },
+          { "label": "Metabolic Reset", "href": "https://glp1.embracehealth.ai" },
+          { "label": "Women’s Health", "href": "/womens-health" },
+          { "label": "Menopause & Perimenopause", "href": "/menopause" },
+          { "label": "Low Desire & Arousal", "href": "/low-desire" },
+          { "label": "PT-141", "href": "/low-desire/pt-141" },
+          { "label": "Oxytocin", "href": "/low-desire/oxytocin" },
+          { "label": "Sermorelin", "href": "/sermorelin" },
+          { "label": "Hair Loss", "href": "/hair-loss" },
+          { "label": "Sleep Testing", "href": "/app/sleep-health" },
+          { "label": "Mental Health", "href": "/app/mental-health" }
+        ]
+      },
+      "groups": [
+        {
+          "label": "Hormone Health",
+          "links": [
+            { "label": "Menopause & Perimenopause", "href": "https://shop.embracehealth.ai/collections/menopause-perimenopause" },
+            { "label": "Hormone Replacement Therapy (HRT)", "href": null },
+            { "label": "Women’s Hormone Lab Panels", "href": "https://shop.embracehealth.ai/collections/womens-labs" }
+          ]
+        },
+        {
+          "label": "Sexual Health",
+          "links": [
+            { "label": "Low Libido & Arousal", "href": "https://shop.embracehealth.ai/collections/sexual-wellness-woman" }
+          ]
+        },
+        {
+          "label": "Other Treatments",
+          "links": [
+            { "label": "Weight Loss", "href": "https://shop.embracehealth.ai/collections/weight-management-1" },
+            { "label": "Muscle Preservation", "href": "https://shop.embracehealth.ai/collections/muscle-growth" },
+            { "label": "Hair Loss", "href": "https://shop.embracehealth.ai/collections/hair-loss" },
+            { "label": "Herpes Treatment", "href": "https://shop.embracehealth.ai/collections/herpes-treatment" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Lab Panels",
+      "view_all": { "label": "View All Lab Panels", "href": "https://shop.embracehealth.ai/collections/all-lab-tests" },
+      "groups": [
+        {
+          "label": "Men",
+          "links": [
+            { "label": "TRT Lab Panel", "href": "https://shop.embracehealth.ai/products/testosterone-panel" },
+            { "label": "Comprehensive Testosterone Panel", "href": "https://shop.embracehealth.ai/products/testosterone-panel" },
+            { "label": "Optimized Male Health", "href": "https://shop.embracehealth.ai/products/optimized-male-health-panel" },
+            { "label": "Male Longevity Panel", "href": "https://shop.embracehealth.ai/products/male-longevity-panel" }
+          ]
+        },
+        {
+          "label": "Women",
+          "links": [
+            { "label": "HRT Lab Panels", "href": null },
+            { "label": "Female Hormone Panels", "href": null },
+            { "label": "Optimized Female Health", "href": "https://shop.embracehealth.ai/products/optimized-female-health-panel" },
+            { "label": "Female Longevity Panel", "href": "https://shop.embracehealth.ai/products/female-longevity-panel-1" }
+          ]
+        },
+        {
+          "label": "General",
+          "links": [
+            { "label": "GLP-1 Comprehensive Panel", "href": "https://shop.embracehealth.ai/products/glp-1-comprehensive-lab-1" },
+            { "label": "Enhanced Metabolic Panel", "href": "https://shop.embracehealth.ai/products/enhanced-metabolic-with-pancreas-1" },
+            { "label": "Comprehensive Health Panels", "href": "https://shop.embracehealth.ai/products/comprehensive-panel-1" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Test Kits",
+      "view_all": { "label": "View All Test Kits", "href": null },
+      "groups": [
+        {
+          "label": "DNA Testing",
+          "links": [
+            { "label": "Weight Management DNA Test", "href": null },
+            { "label": "How DNA Testing Works", "href": null },
+            { "label": "Understanding Your Results", "href": null }
+          ]
+        },
+        {
+          "label": "Sleep Testing",
+          "links": [
+            { "label": "At-Home Sleep Apnea Test", "href": "/app/sleep-health" },
+            { "label": "WatchPAT ONE", "href": "/app/sleep-health" },
+            { "label": "Sleep Apnea Quiz", "href": "/sleep-quiz" },
+            { "label": "How Sleep Testing Works", "href": null }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Supplements",
+      "view_all": { "label": "Explore All Supplements", "href": "https://shop.embracehealth.ai/collections/all-supplements" },
+      "groups": [
+        {
+          "label": "Fitness & Performance",
+          "links": [
+            { "label": "Weight Management", "href": "https://shop.embracehealth.ai/collections/supplement-weight-management" },
+            { "label": "GLP-1 Nutritional Support", "href": "https://shop.embracehealth.ai/collections/glp-1-support-supplements" },
+            { "label": "Muscle Growth", "href": "https://shop.embracehealth.ai/collections/muscle-growth-supplements" },
+            { "label": "Muscle Preservation", "href": null },
+            { "label": "Strength & Performance", "href": null },
+            { "label": "Workout Recovery", "href": "https://shop.embracehealth.ai/collections/recovery" }
+          ]
+        },
+        {
+          "label": "Health & Wellness",
+          "links": [
+            { "label": "Men’s Wellness", "href": "https://shop.embracehealth.ai/collections/mens-general-wellnes" },
+            { "label": "Women’s Wellness", "href": "https://shop.embracehealth.ai/collections/womens-general-wellness" },
+            { "label": "Sexual Wellness", "href": null },
+            { "label": "Sleep & Relaxation", "href": null },
+            { "label": "Digestive Health", "href": null },
+            { "label": "Metabolic Wellness", "href": null },
+            { "label": "Hair, Skin & Nails", "href": null },
+            { "label": "Healthy Aging", "href": null }
+          ]
+        },
+        {
+          "label": "Shop by Type",
+          "links": [
+            { "label": "All Supplements", "href": "https://shop.embracehealth.ai/collections/all-supplements" },
+            { "label": "Individual Supplements", "href": "https://shop.embracehealth.ai/collections/supplements-single" },
+            { "label": "Supplement Bundles", "href": "https://shop.embracehealth.ai/collections/bundles" },
+            { "label": "Protein Powders", "href": null },
+            { "label": "Best Sellers", "href": null }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Peptides",
+      "view_all": { "label": "Explore Peptide Information", "href": null },
+      "groups": [
+        {
+          "label": "Education",
+          "links": [
+            { "label": "Understanding Peptides", "href": null },
+            { "label": "Compounded Medications", "href": null },
+            { "label": "Safety & Regulatory Information", "href": null },
+            { "label": "Frequently Asked Questions", "href": null }
+          ]
+        },
+        {
+          "label": "Peptide Treatments",
+          "links": [
+            { "label": "Sermorelin", "href": "/sermorelin" },
+            { "label": "PT-141", "href": "/low-desire/pt-141" },
+            { "label": "Oxytocin", "href": "/low-desire/oxytocin" }
+          ]
+        },
+        {
+          "label": "Clinical Information",
+          "links": [
+            { "label": "Provider Evaluation", "href": null },
+            { "label": "Prescription Requirements", "href": null },
+            { "label": "Pharmacy Standards", "href": null },
+            { "label": "Eligibility & Availability", "href": null }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "The App",
+      "view_all": { "label": "Explore the Embrace App", "href": "/app/features" },
+      "groups": [
+        {
+          "label": "Body & Movement",
+          "links": [
+            { "label": "Embrace 3D Body Mapping", "href": null },
+            { "label": "Body Composition Tracking", "href": null },
+            { "label": "Physical Transformation", "href": null },
+            { "label": "AI Workout Coaching", "href": null },
+            { "label": "Workout Logging", "href": null },
+            { "label": "Exercise Form Analysis", "href": null },
+            { "label": "Embrace MSK & Mobility", "href": null },
+            { "label": "Movement Assessment", "href": null },
+            { "label": "iStride — Run, Walk & Hike", "href": null }
+          ]
+        },
+        {
+          "label": "Nutrition & Personal Health",
+          "links": [
+            { "label": "MacrosChef", "href": null },
+            { "label": "PantryChef", "href": null },
+            { "label": "Meal & Grocery Planning", "href": null },
+            { "label": "GLP-1 Companion", "href": null },
+            { "label": "Sleep & Recovery", "href": null },
+            { "label": "Men’s Health", "href": null },
+            { "label": "Women’s Health", "href": null },
+            { "label": "Longevity & Healthy Aging", "href": null },
+            { "label": "Compass — Daily Health Actions", "href": null }
+          ]
+        },
+        {
+          "label": "Connected Health",
+          "links": [
+            { "label": "Personal Health OS", "href": null },
+            { "label": "Couples OS", "href": null },
+            { "label": "Family OS", "href": null },
+            { "label": "Health Records", "href": null },
+            { "label": "Connected Devices", "href": null },
+            { "label": "Embrace Rewards", "href": "/app/rewards" },
+            { "label": "Plans & Pricing", "href": null },
+            { "label": "Explore All Features", "href": "/app/features" },
+            { "label": "Download the App", "href": "https://app.embracehealth.ai" }
+          ]
+        }
+      ]
+    }
+  ],
+  "icons": {
+    "search": { "label": "Search", "href": "https://shop.embracehealth.ai/search" },
+    "account": { "label": "Account", "href": "https://app.embracehealth.ai/?auth=signin" },
+    "cart": { "label": "Cart", "href": "https://shop.embracehealth.ai/cart" }
+  },
+  "campaign": {
+    "enabled": true,
+    "headline": "Are you overpaying for your health?",
+    "subhead": "Compare your current healthcare and wellness costs with Embrace.",
+    "cta_label": "Compare & Save — Free Analysis",
+    "cta_label_short": "Compare & Save",
+    "href": null
+  }
+}
