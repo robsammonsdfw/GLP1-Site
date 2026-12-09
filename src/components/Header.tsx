@@ -163,6 +163,10 @@ const Header: React.FC = () => {
                 const key = `u:${item.label}`;
                 const open = openKey === key;
                 const id = `menu-${slug(key)}`;
+                if (!item.links?.length) return (
+                  <MenuLink key={key} link={{ label: item.label, href: item.href }}
+                    className="text-[11px] font-bold uppercase tracking-[0.15em] hover:text-[#00B6A0] transition-colors" />
+                );
                 return (
                   <div key={key} className="relative h-full flex items-center"
                     onMouseEnter={() => hoverOpen(key)} onMouseLeave={hoverClose}>
@@ -388,6 +392,12 @@ const Header: React.FC = () => {
             {UTILITY.map((item) => {
               const key = `u:${item.label}`;
               const open = mobileOpen === key;
+              if (!item.links?.length) return (
+                <li key={key} className="border-b border-[#002534]/10">
+                  <MenuLink link={{ label: item.label, href: item.href }} onNavigate={closeMobile}
+                    className="w-full min-h-[48px] flex items-center text-[12px] font-black uppercase tracking-[0.15em] text-[#002534]/70" />
+                </li>
+              );
               return (
                 <li key={key} className="border-b border-[#002534]/10">
                   <button type="button" onClick={() => setMobileOpen(open ? null : key)} aria-expanded={open}
